@@ -1,0 +1,8 @@
+Category,Qty,Item,Technical specification,Design notes
+Battery,1,Protected LiPo,1S 3.7 V 1000 mAh; 5 x 34 x 50 mm; integrated protection circuit,"Use a harness at least 120 mm long with a JST SH 1.0 mm 2-pin connector to reach CN3 from the battery cavity."
+Camera,1,Autofocus camera,OV5640 5 MP DVP module; 24-pin FPC; 68D lens; 78 mm FPC,"Connects to FPC1, a 24-pin 0.5 mm bottom-contact connector."
+Display,1,SPI LCD module,2.2-inch TFT; 320 x 240; ILI9341 / MSP2202; no-touch configuration,
+Interconnects,1,Display and keypad cables,Two 14-pin 0.5 mm FPC cables; M2 inserts and M2 x 10 mm screws,"Match the cable contact orientation to the U-bend between J_KEY and X1."
+Keyboard contacts,49,Tactile switches or membrane domes,7 x 7 key matrix,"Select the contact type after checking fit with the keymat and modules."
+Storage,1,microSD card,SPI interface,Select after initial hardware validation.
+Enclosure,5,Modular case parts,Front shell; rear shell; keymat; camera slider; sliding cover,See the modular enclosure models.
