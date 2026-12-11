@@ -31,7 +31,7 @@ The hardware design is ready for prototype fabrication:
 - [Manual-assembly component list](hardware/bom/NablaCalc_Manual_Assembly_BOM.csv)
 - [Keyboard sub-PCB](hardware/segunda_pcb/)
 - [Modular 14 mm enclosure](mechanical/modular_14mm/)
-- [Onshape 3D assembly](mechanical/onshape_exports/)
+- Onshape 3D assembly (see exported models in [mechanical/onshape_exports](mechanical/onshape_exports/))
 - [Firmware source](firmware/nabla_firmware/)
 
 See [LICENSE](LICENSE) for license terms.
